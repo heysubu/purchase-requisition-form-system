@@ -21,22 +21,22 @@ The system helps procurement teams by:
 
 **[Download `Purchase_Requisition_Form_System.xlsx` directly from this folder](./Purchase_Requisition_Form_System.xlsx)**
 
-> Click the link above to access the live system in Excel Online
+> Click the link above to view and download the unlocked Excel workbook directly on GitHub
 
 ## 📊 System Screenshots
 
 ### Purchase Requisition Form (Print-Ready)
-<img width="1359" height="719" alt="1" src="./screenshots/Fig3_Purchase_Requisition_Form_ready_for_pr.png" />
+<img width="1359" height="719" alt="1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgiQj5zejSu7jRqmQm9gkBpn9Th5NRtYJNE0iXgt7dEq0z8j1UkEkY0Jl9Kr8fpj8wRytZfvBt8LpjZeeGCUPrkrHtCSig-pqucGL8MuBOw6_8xMJ3rnq0ANDhDj_lSPUrEGtrBNvYmU7G_ulwLQYZIuYUg2FRGZkBdkNmbIP_ShXb09r7AMd4YF3wMW04/s1600/Fig3_Purchase_Requisition_Form_ready_for_pr.png" />
 
 *Professional requisition form ready for printing with all details auto-filled from data sheet*
 
 ### Data Entry Sheet with Duplicate Detection
-<img width="1362" height="720" alt="2" src="./screenshots/Fig2_Centralized_Data_Entry_Sheet_showing_d.png" />
+<img width="1362" height="720" alt="2" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMZcalWx-tU70ewGlmqNxMhjMfacYaVJ6_w8YTCzm2_28FaBHsjiXI3QPiaHotwBCvkZCVbePWihURMlhO8S7wvgAw7uybTPI8xqVUraP1cB2E-pLxhkBG1YtKdenLYzYYJLDDKDjDGr5wRhFnSQeJuwPsBpGE6RDSX0gHh7Z0yh1yOQl4Zcq0VnKAU34/s1600/Fig2_Centralized_Data_Entry_Sheet_showing_d.png" />
 
 *Centralized data management with automatic duplicate detection and dropdown validation*
 
 ### Validation Sheet - Master Data Setup
-<img width="1359" height="716" alt="3" src="./screenshots/Fig1_Validation_Sheet_for_Master_Data_setup.png" />
+<img width="1359" height="716" alt="3" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjV27tR8VgYY-Ph2JhAeJGLwX93TKnAnUJtuyzK0fVD5t8l9TVpwQ1by0n0-jeE3G9OfjmKH_CIDfINNM3-tXFr-ebMc7YF1bGXXBUOWfDuygvO4nxMT1bGsf0Obu28dt3iyvEHkF0MgE385rSudvqrTSrcI7V7PknYv-UPppoU7mWrg7RsdrURnIPXnvY/s1600/Fig1_Validation_Sheet_for_Master_Data_setup.png" />
 
 *Master data configuration for companies, vendors, managers, and departments*
 
